@@ -12,4 +12,4 @@ Admin 페이지
 
 
 ***
-![Admin 메인](https://user-images.githubusercontent.com/61741925/91767287-df6b2c80-ec16-11ea-8026-dc33aec91791.png)
+![Admin 메인](https://user-images.githubusercontent.com/61741925/91767499-3113b700-ec17-11ea-9a02-abe66a5c0b85.png)
